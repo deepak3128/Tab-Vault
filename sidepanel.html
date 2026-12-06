@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tab Vault</title>
+  <link rel="stylesheet" href="sidepanel.css" />
+</head>
+<body>
+  <header>
+    <div class="title">
+      <h1>Tab Vault</h1>
+      <span id="count"></span>
+    </div>
+    <label class="switch" title="Auto-save on/off">
+      <input type="checkbox" id="auto" />
+      <span class="slider"></span>
+    </label>
+  </header>
+
+  <input id="search" type="search" placeholder="Search saved links..." />
+
+  <nav class="filters">
+    <button data-filter="all" class="active">All</button>
+    <button data-filter="open">Open</button>
+    <button data-filter="closed">Closed</button>
+    <button data-filter="starred">★ Starred</button>
+  </nav>
+
+  <main id="list"></main>
+
+  <footer>
+    <div class="tools">
+      <button id="exportJson">Export JSON</button>
+      <button id="exportTxt">Export TXT</button>
+      <button id="import">Import</button>
+      <button id="clear" class="danger">Clear all</button>
+    </div>
+    <input type="file" id="file" accept=".json,application/json" hidden />
+    <div class="credit">Made by <strong>Deepak Katiyar</strong></div>
+  </footer>
+
+  <script src="sidepanel.js"></script>
+</body>
+</html>
