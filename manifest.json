@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Vault",
+  "version": "1.0.0",
+  "author": "Deepak Katiyar",
+  "description": "Automatically saves every link from your open tabs into a side panel, so you never lose a page. Made by Deepak Katiyar.",
+  "permissions": ["tabs", "storage", "unlimitedStorage", "sidePanel", "favicon"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "action": {
+    "default_title": "Open Tab Vault"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
